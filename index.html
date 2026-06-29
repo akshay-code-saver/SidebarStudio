@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sidebar Studio</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/home.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            Sidebar Studio
+        </div>
+
+        <nav>
+
+            <button class="nav-btn active" data-page="home">
+                🏠 Home
+            </button>
+
+            <button class="nav-btn">
+                ➕ New Project
+            </button>
+
+            <button class="nav-btn" data-page="history">
+                🕘 History
+            </button>
+
+            <button class="nav-btn">
+                ⭐ Templates
+            </button>
+
+            <button class="nav-btn" data-page="settings">
+                ⚙ Settings
+            </button>
+
+        </nav>
+
+    </aside>
+
+    <main class="content">
+
+        <header class="topbar">
+
+            <input
+                type="text"
+                placeholder="Search..."
+            >
+
+        </header>
+
+        <section id="page-container">
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/router.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

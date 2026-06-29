@@ -1,0 +1,101 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Theme */
+
+:root{
+
+    --bg:#0d1117;
+    --sidebar:#111827;
+    --card:#161b22;
+    --accent:#4f8cff;
+    --text:#ffffff;
+    --text2:#9ca3af;
+    --border:#30363d;
+
+}
+
+/* Body */
+
+body{
+
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    overflow:hidden;
+
+}
+
+/* Layout */
+
+.app{
+
+    display:flex;
+    height:100vh;
+}
+
+/* Main */
+
+.content{
+
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+/* Topbar */
+
+.topbar{
+
+    height:65px;
+    border-bottom:1px solid var(--border);
+
+    display:flex;
+    align-items:center;
+
+    padding:0 25px;
+
+    background:#111827;
+}
+
+/* Search */
+
+.topbar input{
+
+    width:300px;
+
+    padding:12px 15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#1f2937;
+
+    color:white;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+/* Pages */
+
+#page-container{
+
+    flex:1;
+
+    overflow:auto;
+
+    padding:30px;
+
+}

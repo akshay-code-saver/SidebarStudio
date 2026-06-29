@@ -1,0 +1,84 @@
+.subtitle{
+
+    color:var(--text2);
+
+    margin-top:10px;
+    margin-bottom:30px;
+
+}
+
+.home-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    border-radius:18px;
+
+    padding:25px;
+
+}
+
+.card h2{
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:var(--text2);
+
+}
+
+.card ul{
+
+    margin-top:15px;
+
+    padding-left:20px;
+
+}
+
+.card li{
+
+    margin-bottom:10px;
+
+}
+
+.new-project button{
+
+    margin-top:25px;
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--accent);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    transition:.25s;
+
+}
+
+.new-project button:hover{
+
+    transform:translateY(-2px);
+
+}
