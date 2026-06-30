@@ -10,6 +10,16 @@ async function loadPage(page) {
 
         container.innerHTML = html;
 
+        if(page==="home"){
+
+    const script=document.createElement("script");
+
+    script.src="js/home.js?"+Date.now();
+
+    document.body.appendChild(script);
+
+}
+
     } catch (err) {
 
         container.innerHTML = `

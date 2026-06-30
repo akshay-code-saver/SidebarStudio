@@ -1,20 +1,15 @@
-document.querySelectorAll(".nav-btn").forEach(button => {
+function showToast(message){
 
-    button.addEventListener("click", () => {
+    const toast=document.getElementById("toast");
 
-        document.querySelectorAll(".nav-btn")
-            .forEach(btn => btn.classList.remove("active"));
+    toast.textContent=message;
 
-        button.classList.add("active");
+    toast.classList.add("show");
 
-        const page = button.dataset.page;
+    setTimeout(()=>{
 
-        if(page){
+        toast.classList.remove("show");
 
-            loadPage(page);
+    },2500);
 
-        }
-
-    });
-
-});
+}

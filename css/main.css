@@ -99,3 +99,45 @@ body{
     padding:30px;
 
 }
+
+/* Toast Notification */
+
+#toast{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    background:#238636;
+
+    color:white;
+
+    padding:16px 22px;
+
+    border-radius:14px;
+
+    font-weight:600;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+    transition:.35s;
+
+    pointer-events:none;
+
+    z-index:9999;
+
+}
+
+#toast.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}

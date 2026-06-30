@@ -12,7 +12,9 @@ Build beautiful HTML sidebars without touching code.
 
         <p>Create a brand-new sidebar.</p>
 
-        <button>Create</button>
+        <button id="newProjectBtn">
+            Create Project
+        </button>
 
     </div>
 
@@ -21,12 +23,52 @@ Build beautiful HTML sidebars without touching code.
         <h2>🕘 Recent Projects</h2>
 
         <ul>
-
             <li>Space Sidebar</li>
             <li>Chess Sidebar</li>
             <li>Galaxy Club</li>
-
         </ul>
+
+    </div>
+
+</div>
+
+<!-- Modal -->
+
+<div id="projectModal" class="modal">
+
+    <div class="modal-content">
+
+        <h2>Create Project</h2>
+
+        <label>Project Name</label>
+        <input id="projectName" type="text" placeholder="My Sidebar">
+
+        <label>Theme</label>
+
+        <select id="projectTheme">
+
+            <option>Space</option>
+            <option>Chess</option>
+            <option>Modern</option>
+            <option>Glass</option>
+
+        </select>
+
+        <label>Width</label>
+
+        <input id="projectWidth" type="number" value="280">
+
+        <div class="modal-buttons">
+
+            <button id="cancelBtn">
+                Cancel
+            </button>
+
+            <button id="createBtn">
+                Create
+            </button>
+
+        </div>
 
     </div>
 
